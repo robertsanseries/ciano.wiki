@@ -22,3 +22,5 @@ Don’t forget to make your reports compelling. It’s up to you to sell the mer
 ## Be Prepared to Iterate
 
 Don’t be upset if a developer plainly states that they don’t want to implement your idea. Remember that they have plans too. You might have to go back to the drawing board a bit. Listen to their feedback. Your design might be a little over-engineered, it might conflict with other designs being worked on, or maybe it’s just in conflict with the goals and scope of the app. Remember that you’re in the position of requesting someone to devote their time to something. You’re asking for a favor. Don’t be afraid to argue a position within polite reason, but remember to stay humble.
+
+Reference: https://elementary.io/pt_BR/docs/code/reference#reference
