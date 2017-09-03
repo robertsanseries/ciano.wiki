@@ -192,3 +192,5 @@ Ideally, lines should have no more than 80 characters per line, because this is 
  * Authored by: Author <author@example.com>
 */
 ```
+
+Reference: https://elementary.io/pt_BR/docs/code/reference#reference
