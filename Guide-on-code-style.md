@@ -193,4 +193,6 @@ Ideally, lines should have no more than 80 characters per line, because this is 
 */
 ```
 
-Reference: https://elementary.io/pt_BR/docs/code/reference#reference
+### Reference:
+
+[elementary docs code reference](https://elementary.io/pt_BR/docs/code/reference#reference)
