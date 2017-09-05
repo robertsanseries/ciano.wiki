@@ -32,4 +32,6 @@ If you're reporting a "Wishlist" issue, like a feature request, a developer may 
 
 Avoid make comments that simply say "This issue affects me as well". This clutters up the tracker and can make it difficult to find important information that may solve the issue. Only comment if you are providing additional information that helps find the source of the issue. If you only want to let a developer know that you are affected, use the reactions system to add a symbol.
 
-Reference: https://elementary.io/pt_BR/docs/code/reference#reference
+### Reference:
+
+[elementary docs code reference](https://elementary.io/pt_BR/docs/code/reference#reference)
