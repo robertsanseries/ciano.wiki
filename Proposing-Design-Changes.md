@@ -25,4 +25,4 @@ Don’t be upset if a developer plainly states that they don’t want to impleme
 
 ### Reference:
 
-[elementary docs code reference](https://elementary.io/pt_BR/docs/code/reference#reference)
+[elementary docs code reference](https://elementary.io/pt_BR/docs/code/reference#proposing-design-changes)
